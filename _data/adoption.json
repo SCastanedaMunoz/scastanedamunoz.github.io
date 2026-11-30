@@ -1,194 +1,194 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "packages": 26,
-  "total_display": "1080K+",
-  "npm_display": "822K+",
-  "nuget_display": "257K+",
-  "npm_adapters_display": "654,705",
-  "npm_extras_display": "~131K",
-  "nuget_adapters_display": "146,348",
-  "nuget_extras_display": "~92K",
+  "total_display": "951K+",
+  "npm_display": "687K+",
+  "nuget_display": "263K+",
+  "npm_adapters_display": "518,042",
+  "npm_extras_display": "~133K",
+  "nuget_adapters_display": "149,550",
+  "nuget_extras_display": "~94K",
   "npm_tree": [
     [
       "MobileFuse",
-      293692,
-      0
-    ],
-    [
-      "BidMachine",
-      167855,
+      314738,
       0
     ],
     [
       "Mediation SDK",
-      36513,
+      37126,
       1
     ],
     [
       "AdMob",
-      18595,
+      19157,
       0
     ],
     [
       "Chartboost",
-      17019,
+      17555,
       0
     ],
     [
       "Google Bidding",
-      16288,
+      16406,
       0
     ],
     [
       "ironSource",
-      14476,
+      14685,
       0
     ],
     [
       "Mintegral",
-      13328,
+      13780,
       0
     ],
     [
       "Pangle",
-      13187,
+      13314,
       0
     ],
     [
       "Unity Ads",
-      12797,
+      13015,
       0
     ],
     [
       "InMobi",
-      12343,
+      12493,
       0
     ],
     [
       "Vungle",
-      12225,
+      12362,
       0
     ],
     [
       "Verve",
-      12088,
+      12120,
       0
     ],
     [
       "AppLovin",
-      11805,
+      11934,
       0
     ],
     [
       "Amazon APS",
-      11198,
+      11254,
       0
     ],
     [
       "Meta",
-      10397,
+      10457,
       0
     ],
     [
       "Digital Turbine",
-      9216,
+      9253,
       0
     ],
     [
       "HyprMX",
-      8196,
+      8204,
+      0
+    ],
+    [
+      "BidMachine",
+      7315,
       0
     ]
   ],
   "nuget_tree": [
     [
       "AdMob",
-      23515,
+      23996,
       0
     ],
     [
       "Google Bidding",
-      23393,
+      23893,
       0
     ],
     [
       "Mediation SDK",
-      19259,
+      19573,
       1
     ],
     [
       "ironSource",
-      13259,
+      13612,
       0
     ],
     [
       "Pangle",
-      11017,
+      11280,
       0
     ],
     [
       "BidMachine",
-      9563,
+      9749,
       0
     ],
     [
       "AppLovin",
-      9077,
+      9252,
       0
     ],
     [
       "Chartboost",
-      7300,
-      0
-    ],
-    [
-      "Amazon APS",
-      6804,
+      7446,
       0
     ],
     [
       "Unity Ads",
-      6746,
+      6952,
+      0
+    ],
+    [
+      "Amazon APS",
+      6938,
       0
     ],
     [
       "InMobi",
-      6408,
+      6535,
       0
     ],
     [
       "Verve",
-      6121,
+      6227,
       0
     ],
     [
       "Meta",
-      6022,
+      6134,
       0
     ],
     [
       "MobileFuse",
-      5256,
+      5448,
       0
     ],
     [
       "Vungle",
-      5170,
+      5244,
       0
     ],
     [
       "Mintegral",
-      3749,
+      3808,
       0
     ],
     [
       "Digital Turbine",
-      2179,
+      2258,
       0
     ],
     [
       "HyprMX",
-      769,
+      778,
       0
     ]
   ]
